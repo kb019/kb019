@@ -2,11 +2,6 @@
 
 <p align="center">AI engineer, currently enjoying building applications with AI.</p>
 
-<p align="center">
-  <a href="https://kb019.github.io/Persnoal_portfolio/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://drive.google.com/file/d/1XPo_-GARx0-Q_8uU-KUGhRRYk3p7qrKa/view?usp=sharing">Resume</a>
-</p>
-
 <br>
 
 <p align="center"><b>Contributed to</b></p>
